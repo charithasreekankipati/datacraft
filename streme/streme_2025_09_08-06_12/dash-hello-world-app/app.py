@@ -5,11 +5,7 @@ import os
 
 
 import streamlit as st,json
-st.write({
-    "CLIENT_ID": bool(os.getenv("DATABRICKS_CLIENT_ID")),
-    "CLIENT_SECRET": bool(os.getenv("DATABRICKS_CLIENT_SECRET")),
-    "TOKEN": bool(os.getenv("DATABRICKS_TOKEN")),
-})
+
 from utils.run_masking_sql import execute_masking_sql
 from datetime import datetime
 from datetime import datetime
