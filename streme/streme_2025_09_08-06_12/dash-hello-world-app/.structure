@@ -1,0 +1,19 @@
+your_project/
+├── app.py                            # Streamlit UI for file upload + agent UI
+├── agent.py                          # LangGraph setup + supervisor
+├── agents/
+│   ├── __init__.py
+│   ├── genie_agent.py
+│   ├── kpi_agent.py
+│   ├── viz_agent.py
+│   ├── profiler_agent.py
+│   ├── medallion_agent.py
+│   ├── dimensional_model_agent.py
+│   └── rag_silver_agent.py
+├── workflows/
+│   └── multichain_builder.py         # Functions to add agents to LangGraph
+├── utils/
+│   ├── upload.py                     # File handling logic
+│   └── sql_connector.py              # Optional: Databricks SQL client
+├── config.py                         # Genie ID, LLM endpoint, UC catalog info
+└── requirements.txt

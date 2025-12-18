@@ -1,0 +1,15 @@
+command: [
+  "streamlit", 
+  "run",
+  "app.py"
+]
+
+env:
+  - name: GROQ_API_KEY
+    valueFrom: secret-2
+  - name: VECTOR_SEARCH_PAT
+    valueFrom: secret
+
+
+
+
